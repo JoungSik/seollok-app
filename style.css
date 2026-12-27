@@ -116,7 +116,7 @@ h3 + p { margin-top: .625rem; }
 .previews article + article { background: var(--mint); }
 .previews p { margin-bottom: var(--gap); text-wrap: balance; }
 .previews img { width: min(85%, 17rem); margin-top: auto; }
-#support { max-width: 800px; padding-bottom: var(--section); }
+#support { padding-block: clamp(3rem, 5vw, 4rem); }
 #support h2 { margin-bottom: var(--gap); }
 details { border-bottom: 1px solid var(--line); }
 details:first-of-type { border-top: 1px solid var(--line); }
@@ -125,7 +125,11 @@ details p { padding-bottom: 1.25rem; }
 .contact { margin-top: clamp(2rem, 4vw, 3rem); }
 .contact > a, .policy > a { display: inline-block; margin-top: 1rem; }
 footer { font-size: .9rem; border-top: 1px solid var(--line); padding-block: 1.25rem; color: var(--slate); }
-.policy { max-width: 720px; padding-block: clamp(2rem, 5vw, 4rem) var(--section); }
+.policy {
+  padding-block: clamp(2rem, 4vw, 3rem) var(--section);
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.8;
+}
 .policy h1 { font-size: clamp(1.65rem, 4vw, 2.65rem); }
 .policy h2 { font-size: 1.34rem; margin-top: clamp(2rem, 4vw, 2.5rem); scroll-margin-top: 1.5rem; }
 .policy p { margin-top: .75rem; }
