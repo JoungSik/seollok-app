@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 470" fill="none">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#c9defa"] { fill: #243e65; }
+      [fill="#f5fbff"] { fill: #395980; }
+      [fill="#e0edff"] { fill: #1c3252; }
+      [fill="#f8fbff"] { fill: #13253e; }
+      [fill="white"] { fill: #0b1422; }
+      [stroke="#8ecfb9"] { stroke: #61bda9; }
+      [stroke="#fff"] { stroke: #2e4a6f; }
+    }
+  </style>
   <path fill="#c9defa" d="m560 470 300-280 64 38 95-111 89 102 210-209 64 83 22-13 96 110v280Z"/>
   <path fill="#f5fbff" d="m560 470 300-280-49 136 79-51 129-158-57 144 81-59 65 17 210-209-41 126 77-45 36 64 74 20 40 63v232Z"/>
   <path fill="#e0edff" d="m0 293 75-26 81 51 100-14 88 85 104-47 106 10 144-150 67 68 47-9 129 97 105-55 95 8 120-129 110 75 112-50 117-104v367H0Z"/>
